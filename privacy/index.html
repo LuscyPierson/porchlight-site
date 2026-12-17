@@ -11,10 +11,10 @@
   p, li { color:var(--text); } .muted { color:var(--muted); } a { color:var(--accent); }
 </style></head><body><main>
 <h1>Privacy Policy</h1>
-<p class="muted">Porchlight · Last updated December 16, 2026</p>
+<p class="muted">Porchlight · Last updated December 17, 2026</p>
 
 <p>Porchlight shows your home cameras in one app. It's built to keep as little about you as possible.
-Porchlight never records, stores or sees your video, and has no ads or tracking.</p>
+Porchlight never records your video or keeps it, and has no ads or tracking.</p>
 
 <h2>What stays on your device</h2>
 <ul>
@@ -36,6 +36,12 @@ tokens from the server, and <b>Delete All My Data</b> removes the install ID too
 It never passes through or gets stored by Porchlight. For linked Ring cameras, the latest still picture and the
 recent activity list (motion and doorbell presses) are passed through the Porchlight server on their way to your
 device, because Ring only answers its partners' servers. The server doesn't keep them.</p>
+<p>Google has no way to get a still picture of a Nest camera, so when a widget asks for one, the Porchlight server
+opens that camera's live stream for a few seconds, keeps a single picture and closes the stream. The picture is held
+only in the server's memory, for up to 30 minutes, and is never written to disk or seen by anyone.</p>
+<p>If you use the optional Porchlight bridge app on a Mac, it can send the latest still picture of each of its cameras to
+the Porchlight server so your widgets update away from home. These pictures are encrypted, only the newest one per camera
+is kept, and they're deleted after a day without updates or when you remove the bridge.</p>
 
 <h2>Sharing</h2>
 <p>We don't collect, sell or share your information.</p>
